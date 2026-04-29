@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PNW Duct Cleaning - Vent Cleaning Services News</title>
+    <link>https://{username}.github.io/{repo}</link>
+    <description>Latest vent cleaning services news and tips from PNW Duct Cleaning in Portland, OR.</description>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 29 Apr 2026 10:08:30 GMT</lastBuildDate>
+    <atom:link href="https://{username}.github.io/{repo}/feed.xml" rel="self" type="application/rss+xml"/>
+    <managingEditor> info@pnwductcleaning.com (PNW Duct Cleaning)</managingEditor>
+    <webMaster> info@pnwductcleaning.com (PNW Duct Cleaning)</webMaster>
+    
+  </channel>
+</rss>
